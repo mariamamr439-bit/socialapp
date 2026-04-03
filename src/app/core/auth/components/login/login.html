@@ -1,0 +1,257 @@
+<section class="grid lg:grid-cols-2">
+  <!-- Left Side -->
+  <div
+    class="signup-hero text-white min-h-screen bg-center bg-cover flex flex-col justify-between p-10"
+    style="
+      background-image:
+        linear-gradient(rgba(20, 71, 230, 0.8), rgba(20, 71, 230, 0.8)),
+        url('/assets/images/imgi_13_signup-bg-DGRfriy9.png');
+    "
+  >
+    <header>
+      <h1>
+        <a class="flex items-center gap-3" href="/" data-discover="true"
+          ><span
+            class="size-12 text-lg font-bold flex justify-center items-center bg-white/40 border border-white/30 rounded-xl"
+            >S</span
+          ><span class="text-2xl font-bold">SocialHub</span></a
+        >
+      </h1>
+    </header>
+    <div class="content space-y-6">
+      <div class="title">
+        <h2 class="text-5xl font-bold mb-2">
+          Welcome Back <br /><span
+            class="pb-4 bg-linear-to-r from-cyan-300 to-cyan-100 bg-clip-text text-transparent"
+            >to SocialHub App</span
+          >
+        </h2>
+        <p class="max-w-md">Signin to connect people all over the world</p>
+      </div>
+      <section class="feature-section">
+        <h3 class="sr-only">Platform Features</h3>
+        <ul class="feature-cards grid lg:grid-cols-2 gap-4">
+          <li
+            class="flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 rounded-xl px-4 py-2 hover:scale-105 transition-transform duration-200"
+          >
+            <div
+              class="icon size-10 flex justify-center items-center rounded-xl bg-teal-400/20 text-green-300"
+            >
+              <i class="fa-solid fa-message"></i>
+            </div>
+            <div class="card-body">
+              <h4>Real-time Chat</h4>
+              <span>Instant messaging</span>
+            </div>
+          </li>
+          <li
+            class="flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 rounded-xl px-4 py-2 hover:scale-105 transition-transform duration-200"
+          >
+            <div
+              class="icon size-10 flex justify-center items-center rounded-xl bg-blue-400/20 text-blue-100"
+            >
+              <i class="fa-solid fa-image"></i>
+            </div>
+            <div class="card-body">
+              <h4>Share Media</h4>
+              <span>Photos &amp; videos</span>
+            </div>
+          </li>
+          <li
+            class="flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 rounded-xl px-4 py-2 hover:scale-105 transition-transform duration-200"
+          >
+            <div
+              class="icon size-10 flex justify-center items-center rounded-xl bg-pink-400/20 text-pink-100"
+            >
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <div class="card-body">
+              <h4>Smart Alerts</h4>
+              <span>Stay updated</span>
+            </div>
+          </li>
+          <li
+            class="flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 rounded-xl px-4 py-2 hover:scale-105 transition-transform duration-200"
+          >
+            <div
+              class="icon size-10 flex justify-center items-center rounded-xl bg-teal-400/20 text-green-300"
+            >
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="card-body">
+              <h4>Communities</h4>
+              <span>Find your tribe</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <ul class="flex items-center gap-5">
+          <li>
+            <div class="flex gap-2 items-center">
+              <i class="fa-solid fa-users"></i>
+              <span class="text-2xl font-bold">2M+</span>
+            </div>
+            <p>Active Users</p>
+          </li>
+          <li>
+            <div class="flex gap-2 items-center">
+              <i class="fa-solid fa-heart"></i>
+              <span class="text-2xl font-bold">10M+</span>
+            </div>
+            <p>Posts Shared</p>
+          </li>
+          <li>
+            <div class="flex gap-2 items-center">
+              <i class="fa-solid fa-message"></i>
+              <span class="text-2xl font-bold">50M+</span>
+            </div>
+            <p>Messages Sent</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+    <figure
+      class="bg-white/20 border border-white/30 backdrop-blur-sm rounded-xl p-4 space-y-4 hover:bg-white/25 transition-colors duration-200"
+    >
+      <div class="rating-average text-yellow-300">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <blockquote class="text-lg italic">
+        <p>
+          "SocialHub has completely changed how I connect with friends and discover new communities.
+          The experience is seamless!"
+        </p>
+      </blockquote>
+      <figcaption class="author flex items-center gap-3">
+        <img
+          class="size-12 rounded-full rounded-circle imageye-selected"
+          alt=""
+          src="/assets/images/imgi_1_alex-avatar-BLDJqiDr.png"
+        />
+        <div class="info flex flex-col">
+          <cite>Alex Johnson</cite><span class="text-sm text-gray-300">Product Designer</span>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Right Side -->
+
+  <div class="login-form bg-gray-100 py-12 min-h-screen flex justify-center items-center">
+    <form
+      [formGroup]="loginForm"
+      class="w-full bg-white max-w-lg mx-auto p-8 rounded-2xl shadow space-y-5"
+      (ngSubmit)="submitLogin()"
+    >
+      <header class="text-center space-y-2">
+        <h2 class="text-3xl font-bold">Login</h2>
+        <p>
+          Don't have an account?
+          <a class="text-blue-400" routerLink="/signup" data-discover="true">Sign up</a>
+        </p>
+      </header>
+      <div class="social-btns flex items-center gap-3 *:grow">
+        <button
+          class="btn hover:scale-105 py-2 rounded-2xl border-2 border-gray-200 transition-transform duration-200"
+        >
+          <i class="fa-brands fa-google text-red-500"></i>
+          <span>Google</span></button
+        ><button
+          class="btn bg-blue-500 py-2 rounded-2xl text-white hover:scale-105 transition-transform duration-200"
+        >
+          <i class="fa-brands fa-facebook-f"></i>
+          <span>Facebook</span>
+        </button>
+      </div>
+      <div
+        class="seperator text-gray-400 text-sm relative text-center after:w-1/3 after:h-px after:bg-linear-to-r after:from-transparent after:via-gray-400/40 after:to-transparent after:absolute after:right-0 after:top-1/2 after:-translate-y-1/2 before:w-1/3 before:h-px before:bg-linear-to-r before:from-transparent before:via-gray-400/40 before:to-transparent before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 undefined"
+      >
+        or continue with email
+      </div>
+      <div class="form-controls space-y-4">
+        <div>
+          <label for="email" class="text-sm mb-1">Email Address</label>
+          <div class="relative">
+            <input
+              placeholder="name@example.com"
+              class="form-control w-full rounded-2xl border-2 border-gray-200 py-2.5 text-gray-200 bg-gray-100 undefined pl-11"
+              id="email"
+              type="email"
+              formControlName="email"
+              value=""
+              name="email"
+            />
+            <i
+              class="fa-solid fa-envelope text-gray-400 absolute left-4 top-1/2 -translate-y-1/2"
+            ></i>
+          </div>
+        </div>
+        @if (loginForm.get('email')?.touched && loginForm.get('email')?.invalid) {
+          <div class="p-4 mb-4 text-sm text-fg-danger-strong rounded-base bg-danger-soft">
+            <span class="font-medium">Email Error:</span>
+            @if (loginForm.get('email')?.getError('required')) {
+              <span> Email is required.</span>
+            }
+            @if (loginForm.get('email')?.getError('email')) {
+              <span> Please enter a valid email.</span>
+            }
+          </div>
+        }
+        <div>
+          <label for="password" class="text-sm mb-1">Password</label>
+          <div class="relative">
+            <input
+              placeholder="Create a strong password"
+              class="form-control w-full rounded-2xl border-2 border-gray-200 py-2.5 text-gray-200 bg-gray-100 undefined pl-11"
+              id="password"
+              [type]="showPassword ? 'text' : 'password'"
+              formControlName="password"
+              value=""
+              name="password"
+            />
+            <i class="fa-solid fa-lock text-gray-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <button
+              type="button"
+              (click)="showPassword = !showPassword"
+              class="absolute inset-y-0 right-3 flex items-center text-body focus:ring-4 focus:ring-brand-medium"
+            >
+              <fa-icon [icon]="showPassword ? faEyeSlash : faEye" />
+            </button>
+          </div>
+        </div>
+        @if (loginForm.get('password')?.touched && loginForm.get('password')?.invalid) {
+          <div class="p-4 mb-4 text-sm text-fg-danger-strong rounded-base bg-danger-soft">
+            <span class="font-medium">Password Error:</span>
+            @if (loginForm.get('password')?.getError('required')) {
+              <span> Password is required.</span>
+            }
+          </div>
+        }
+        @if (errorMessage) {
+          <div class="p-4 mb-4 text-sm text-fg-danger-strong rounded-base bg-danger-soft">
+            <span class="font-medium">Error: </span>{{ errorMessage }}
+          </div>
+        }
+      </div>
+      <button
+        type="submit"
+        [disabled]="loginForm.invalid || isLoading"
+        [class.cursor-not-allowed]="loginForm.invalid || isLoading"
+        class="btn disabled:cursor-not-allowed rounded-2xl disabled:from-gray-500 disabled:to-gray-400 w-full py-3 bg-linear-to-r from-blue-600 to-blue-400 border-none text-white font-bold"
+      >
+        @if (isLoading) {
+          <fa-icon [icon]="faSpinner" class="animate-spin me-2" />
+          <span>Loading...</span>
+        } @else {
+          <span>Sign in</span>
+          <i class="fa-solid fa-arrow-right ms-2"></i>
+        }
+      </button>
+    </form>
+  </div>
+</section>
